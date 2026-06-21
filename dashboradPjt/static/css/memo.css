@@ -1,0 +1,66 @@
+.memo_menu_wrap {
+    position: fixed;
+    top: 65%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+}
+
+.memo_menu_wrap a {
+    color: white;
+    font-size: 32px;
+    text-decoration: none;
+    margin: 0 20px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+#memo_write_wrap {
+    position: fixed;
+    top: 75%;
+    left: 50%;
+    z-index: 10;
+    width: min(520px, calc(100% - 40px));
+    text-align: center;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+.memo_write_form {
+    text-align: center;
+}
+
+.input_memo,
+textarea {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 5px 0;
+    padding: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 4px;
+    color: white;
+    background: rgba(255, 255, 255, 0.14);
+    outline: none;
+}
+
+.input_memo::placeholder {
+    color: rgba(255, 255, 255, 0.72);
+}
+
+textarea {
+    height: 180px;
+    resize: none;
+}
+
+.input_memo_button {
+    width: calc(50% - 5px);
+    margin-top: 5px;
+    padding: 12px;
+    border: 1px solid rgba(255,255,255,0.45);
+    border-radius: 4px;
+    color: white;
+    background: rgba(255,255,255,0.14);
+    cursor: pointer;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+}
+

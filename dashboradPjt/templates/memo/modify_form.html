@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MEMO MODIFY</title>
+</head>
+<body>
+
+    {% include 'include/background_video.html' %}
+    {% include 'include/header.html' %}
+    {% include 'include/nav.html' %}
+    
+    <article id="memo_modify_wrap">
+        <div class="memo_modify_form">
+            <form action="/memo/modify_confirm" method="post" name="modify_form">
+                <input type="hidden" name="memoId" value="{{ memo.memoId }}">
+                <input class="input_memo" type="text" name="title" value="{{ memo.title }}">
+                <br>
+                <textarea name="memocontent">{{ memo.content }}</textarea>
+                <br>
+                <input class="input_memo_button" type="submit" value="MODIFY">
+                <input class="input_memo_button" type="reset" value="RESET">
+            </form>
+        </div>
+    </article>
+    
+</body>
+</html>

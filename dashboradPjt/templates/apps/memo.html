@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Interplanetary Network</title>
+
+    <link href="{{ url_for('static', filename='css/memo.css') }}" rel="stylesheet">
+</head>
+
+<body>
+
+    {% include 'include/background_video.html' %}
+    {% include 'include/header.html' %}
+    {% include 'include/nav.html' %}
+
+    <div class="memo_menu_wrap">
+        <a href="/memo/write_form">WRITE MEMO</a>
+        
+        <a href="/memo/list_form">MEMO LIST</a>
+    </div>
+
+</body>
+
+</html>

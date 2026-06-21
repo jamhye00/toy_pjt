@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MEMO lIST</title>
+</head>
+<body>
+
+    {% include 'include/background_video.html' %}
+    {% include 'include/header.html' %}
+    {% include 'include/nav.html' %}
+
+    <article id="memo_list_wrap">
+
+        <a href="/memo/list_form?sort=latest">최신순</a>
+        <a href="/memo/list_form?sort=oldest">오래된순</a>
+        
+        {% for memo in memos %}
+        <div class="memo_list_form">
+            
+            <a href="/memo/modify_form/{{ memo.memoId }}">
+                <h3>[{{ loop.index }}] {{ memo.title }}</h3>
+            </a>
+            
+            <small>
+                작성일: {{ memo.regDate }}
+            </small>
+
+            {% if memo.regDate != memo.updateDate %}
+            <br>
+            <small>
+                수정일: {{ memo.updateDate }}
+            </small>
+            {% endid %}
+
+            <a href="/memo/delete_confirm/{{ memo.memoId }}">
+                DELETE
+            </a>
+            </div>
+        {% endfor %}
+
+    </article>
+</body>
+</html>

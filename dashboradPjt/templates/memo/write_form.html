@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MEMO WRITE</title>
+
+    <link href="{{ url_for('static', filename='css/memo.css') }}" rel="stylesheet">
+    
+</head>
+<body>
+
+    {% include 'include/background_video.html' %}
+    {% include 'include/header.html' %}
+    {% include 'include/nav.html' %}
+
+    <article id="memo_write_wrap">
+        <div class="memo_write_form">
+            <form action="/memo/write_confirm" method="post" name="write_form">
+                <input class="input_memo" type="text" name="title" placeholder="memo title">
+                <br>
+                <textarea name="memocontent"></textarea>
+                <br>
+                <input class="input_memo_button" type="submit" value="SAVE">
+                <input class="input_memo_button" type="reset" value="RESET">
+            </form>
+        </div>
+    </article>
+    
+</body>
+</html>
